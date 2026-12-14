@@ -1,0 +1,27 @@
+{
+  "dataset": "google-research-datasets/mbpp",
+  "dataset_config": "full",
+  "source_split": "train",
+  "source_fingerprint": "5cdc16311fd8e220",
+  "seed": 42,
+  "source_examples": 374,
+  "retained_examples": 231,
+  "training_examples": 185,
+  "validation_examples": 46,
+  "client_sizes": [
+    37,
+    37,
+    37,
+    37,
+    37
+  ],
+  "validation_fraction": 0.2,
+  "test_timeout_seconds": 5.0,
+  "max_mutation_attempts": 20,
+  "prepared_content_sha256": "8a7ae03de757bbcf3c846b1571232d97a6fd519316e5a775a0c8b680d24b65b5",
+  "skipped": {
+    "no_detected_mutation": 140,
+    "duplicate_reference": 2,
+    "reference_execution_error": 1
+  }
+}
